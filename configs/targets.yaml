@@ -1,0 +1,15 @@
+targets:
+  - name: "HTTPBin OK"
+    type: "http"
+    host: "https://httpbin.org/status/200"
+    expected_status: 200
+    timeout: 3.0
+    enabled: true
+    tags: ["prod", "external"]
+  - name: "Cloudflare DNS TCP"
+    type: "tcp"
+    host: "1.1.1.1"
+    port: 53
+    timeout: 2.0
+    enabled: true
+    tags: ["prod", "network"]
